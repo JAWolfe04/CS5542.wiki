@@ -26,23 +26,31 @@ Please write a wiki document and include:
 # Dataset
 [Dataset Source](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/Data.csv)  
 
-![Download and Save to Google Drive](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/GoogleDrive.png)
+The first part of this ICP involved downloading the dataset and saving it to my Google Drive. The following screenshot shows the Data.csv file in my Google drive.  
 
-![Mount Google Drive](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/MountDrive.png)
+![Download and Save to Google Drive](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/GoogleDrive.png)  
+
+The next step was to mount the Google drive to the Google Collab notebook to be able to use the Data.csv. The following shows mounting of the Google drive to Google Collab:  
+
+![Mount Google Drive](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/MountDrive.png)  
 
 # Analysis
 
-![T-tests](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/TTests.png)
+![T-tests](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/TTests.png)  
 
-![Plots](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/DistPlots.png)
+![Plots](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/DistPlots.png)  
 
-![K-nearest neighbor](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/KNN.png)
+![K-nearest neighbor](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/KNN.png)  
 
 # Github
 
-![Create Repo](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/CreateRepo.png)
+I already had a Github account and did not need to create one, so all that remained to do was to create the repo for the class. The following screenshot shows the creation of the repo:  
 
-![Save to Github](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/SaveToGithub.png)
+![Create Repo](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/CreateRepo.png)  
+
+Next, I needed to save the code from the Google Collab to my newly created Github repo. The following screenshot shows saving of the notebook to Github using the repo and providing ICP 1/Sources/ before the name of the file to give it a destination in the repo:  
+
+![Save to Github](https://github.com/JAWolfe04/CS5542/blob/master/ICP1/Documentation/SaveToGithub.png)  
 
 # Youtube Video
 [![Video Demonstration](https://img.youtube.com/vi/XI4L2f5U1NM/0.jpg)](https://www.youtube.com/watch?v=XI4L2f5U1NM)
